@@ -1,0 +1,13 @@
+﻿{
+    "details":  {
+                    "lines":  null,
+                    "is_default":  null,
+                    "size":  null
+                },
+    "project_path":  "C:\\Users\\devpi\\categorizease",
+    "timestamp":  "\/Date(1780290661590)\/",
+    "reason":  "No page.tsx found",
+    "phase":  "checkpoint",
+    "status":  "failed",
+    "progress":  0
+}
